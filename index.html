@@ -2,28 +2,57 @@
 <html lang="ur" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="سادات کاظمی معشوق اللہ پوترا — تاریخی، روحانی اور نسبی معلومات کا مرکز">
-<title>AlkazmiMPS | سادات کاظمی معشوق اللہ پوترا</title>
+<title>AlkazmiMPS | کاظمی معشوق اللہ پوترا سادات</title>
 <link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
-<header class="top">
-  <div class="brand"><div class="mark">ا</div><div><strong>AlkazmiMPS</strong><small>سادات کاظمی معشوق اللہ پوترا</small></div></div>
-  <nav><a href="#home">صفحۂ اول</a><a href="#history">تاریخ</a><a href="#genealogy">شجرۂ نسب</a><a href="#members">ممبران</a><a href="#register">رجسٹریشن</a></nav>
+<header class="hero">
+  <div class="topline">تاریخ • نسب • روحانیت</div>
+  <h1>AlkazmiMPS</h1>
+  <p>کاظمی معشوق اللہ پوترا سادات شاہ پور لیہ</p>
+  <nav><a href="#intro">تعارف</a><a href="#history">تاریخی مضامین</a><a href="#gallery">تصاویر</a><a href="#tree">شجرۂ نسب</a><a href="#admin">ایڈمن</a></nav>
 </header>
 <main>
-<section class="hero" id="home">
-  <div class="hero-inner">
-    <p class="eyebrow">تاریخی، روحانی و نسبی مرکز</p>
-    <h1>سادات کاظمی<br><em>معشوق اللہ پوترا</em></h1>
-    <p class="lead">تاریخ، خاندانی روایت اور مستند حوالہ جات کو محفوظ کرنے کی ایک مشترکہ کوشش۔</p>
-    <div class="actions"><a class="btn" href="#history">تاریخی تعارف</a><a class="btn outline" href="#register">ممبر بنیں</a></div>
-  </div>
+<section id="intro" class="intro panel">
+ <span class="eyebrow">ایک روحانی و تاریخی جائزہ</span>
+ <h2>خوش آمدید</h2>
+ <p>یہ ویب سائٹ کاظمی معشوق اللہ پوترا سادات کی تاریخ، شجرۂ نسب، شخصیات، مزارات اور مستند حوالہ جات کو محفوظ کرنے کے لیے قائم کی گئی ہے۔</p>
 </section>
-<section class="intro section" id="history"><div><p class="eyebrow">ہمارا مقصد</p><h2>تاریخ کو تحقیق کے ساتھ محفوظ کرنا</h2><p>یہ پلیٹ فارم سادات کاظمی معشوق اللہ پوترا کے تاریخی تعارف، نسبی معلومات، خاندانی شاخوں، مزارات، دستاویزات اور تحقیقی مضامین کے لیے بنایا جا رہا ہے۔ ہر تاریخی دعوے کے ساتھ ممکن ہو تو ماخذ اور حوالہ درج کیا جائے گا۔</p></div><div class="quote">“مستند تاریخ، محفوظ شناخت اور باہمی رابطہ”</div></section>
-<section class="section cards" id="genealogy"><article><span>01</span><h3>شجرۂ نسب</h3><p>خاندانی سلسلوں اور نسبی معلومات کا منظم ریکارڈ۔ شجرے میں شمولیت ایڈمن کی منظوری سے ہوگی۔</p></article><article><span>02</span><h3>تاریخی مقامات</h3><p>شاہ پور لیہ اور دیگر متعلقہ علاقوں کے مزارات، مقامات اور تاریخی دستاویزات۔</p></article><article><span>03</span><h3>تحقیقی مضامین</h3><p>کتب، روایات، سرکاری ریکارڈ اور دیگر حوالہ جات کی مدد سے مرتب مواد۔</p></article></section>
-<section class="section members" id="members"><p class="eyebrow">کمیونٹی</p><h2>ممبران کا پورٹل</h2><p>ممبران کی رجسٹریشن اور پروفائل کا نظام اگلے مرحلے میں محفوظ ڈیٹابیس کے ساتھ منسلک کیا جائے گا۔</p><div class="notice">فی الحال یہ ابتدائی ویب سائٹ کا ڈیزائن ہے۔ اس فارم سے حقیقی اکاؤنٹ یا ڈیٹا محفوظ نہیں ہوتا۔</div></section>
-<section class="section register" id="register"><div><p class="eyebrow">شمولیت</p><h2>ممبرشپ میں دلچسپی</h2><p>مستقبل کے رجسٹریشن نظام میں نام، والد کا نام، موبائل نمبر، شہر اور پاس ورڈ کے ذریعے اکاؤنٹ بنایا جا سکے گا۔ موبائل نمبر کی SMS تصدیق شامل نہیں ہوگی۔</p></div><div class="formbox"><label>مکمل نام<input placeholder="اپنا مکمل نام" disabled></label><label>والد کا نام<input placeholder="والد کا نام" disabled></label><label>موبائل نمبر<input placeholder="03XXXXXXXXX" disabled></label><button disabled>رجسٹریشن جلد دستیاب ہوگی</button></div></section>
+<section id="history">
+ <div class="section-head"><div><span class="eyebrow">تحقیق و تاریخ</span><h2>تاریخی مضامین</h2></div></div>
+ <div id="articles" class="cards"><p class="muted">مضامین لوڈ ہو رہے ہیں…</p></div>
+</section>
+<section id="gallery">
+ <div class="section-head"><div><span class="eyebrow">تصویری ذخیرہ</span><h2>تصاویر اور مزارات</h2></div></div>
+ <div id="gallery-items" class="gallery"><p class="muted">تصاویر لوڈ ہو رہی ہیں…</p></div>
+</section>
+<section id="tree" class="panel">
+ <span class="eyebrow">خاندانی ریکارڈ</span><h2>شجرۂ نسب</h2>
+ <p>شجرۂ نسب کی تفصیلات تحقیق، دستاویزی ثبوت اور حوالہ جات کے ساتھ مرحلہ وار شامل کی جائیں گی۔</p>
+ <div id="genealogy" class="cards"><p class="muted">نسبی اندراجات لوڈ ہو رہے ہیں…</p></div>
+</section>
+<section id="admin" class="panel admin-panel">
+ <span class="eyebrow">صرف مجاز منتظمین کے لیے</span><h2>ایڈمن پینل</h2>
+ <div id="auth-box">
+  <div class="form-grid"><label>ای میل<input id="email" type="email" autocomplete="username" placeholder="آپ کا ای میل"></label><label>پاس ورڈ<input id="password" type="password" autocomplete="current-password" placeholder="پاس ورڈ"></label></div>
+  <button id="login">لاگ اِن</button><p id="auth-message" class="muted">اپنے منظور شدہ ایڈمن اکاؤنٹ سے لاگ اِن کریں۔</p>
+ </div>
+ <div id="admin-tools" hidden>
+  <div class="admin-bar"><span id="admin-status">منتظم لاگ اِن ہے</span><button class="secondary" id="logout">لاگ آؤٹ</button></div>
+  <div class="form-grid">
+   <label>اندراج کی قسم<select id="kind"><option value="article">تاریخی مضمون</option><option value="genealogy">شجرۂ نسب کا اندراج</option><option value="image">تصویر</option></select></label>
+   <label>عنوان / شخصیت کا نام<input id="entry-title" placeholder="عنوان یا نام"></label>
+   <label class="wide">تفصیل / مضمون<textarea id="entry-body" rows="5" placeholder="تفصیل، تاریخی معلومات اور حوالہ درج کریں"></textarea></label>
+   <label>تاریخ (اختیاری)<input id="entry-date" placeholder="مثلاً 1535 عیسوی / 941 ہجری"></label>
+   <label>مقام (اختیاری)<input id="entry-place" placeholder="مثلاً شاہ پور، ضلع لیہ"></label>
+   <label class="wide">حوالہ / ماخذ<input id="entry-source" placeholder="کتاب، صفحہ، دستاویز یا ریکارڈ"></label>
+   <label class="wide" id="file-label">تصویر منتخب کریں (صرف تصویر)<input id="entry-file" type="file" accept="image/*"></label>
+  </div>
+  <button id="publish">محفوظ اور شائع کریں</button><p id="publish-message" class="muted"></p>
+ </div>
+</section>
 </main>
-<footer><strong>AlkazmiMPS</strong><p>سادات کاظمی معشوق اللہ پوترا</p><small>یہ ابتدائی مفت ویب سائٹ ٹیمپلیٹ ہے۔</small></footer>
+<footer>© <span id="year"></span> AlkazmiMPS — علمی و تاریخی آرکائیو</footer>
+<script src="supabase-config.js"></script><script src="app.js"></script>
 </body></html>
