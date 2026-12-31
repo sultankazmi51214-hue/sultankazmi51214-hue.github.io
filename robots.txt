@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sultankazmi51214-hue.github.io/sitemap.xml
