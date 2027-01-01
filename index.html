@@ -24,6 +24,7 @@
 </header>
 
 <main>
+
 <section id="intro" class="intro panel">
 <span class="eyebrow">ایک روحانی و تاریخی جائزہ</span>
 <h2>خوش آمدید</h2>
@@ -53,16 +54,23 @@
 
 <section id="admin" class="panel admin-panel">
 <h2>ایڈمن پینل</h2>
+
 <div id="auth-box">
-<label>ای میل<input id="email" type="email"></label>
-<label>پاس ورڈ<input id="password" type="password"></label>
-<button id="login">لاگ اِن</button>
+<label>ای میل
+<input id="email" type="email">
+</label>
+<label>پاس ورڈ
+<input id="password" type="password">
+</label>
+<button id="login" type="button">لاگ اِن</button>
 <p id="auth-message"></p>
 </div>
 
 <div id="admin-tools" hidden>
-<button id="logout">لاگ آؤٹ</button>
+<button id="logout" type="button">لاگ آؤٹ</button>
+
 <div class="form-grid">
+
 <label>اندراج کی قسم
 <select id="kind">
 <option value="article">تاریخی مضمون</option>
@@ -71,29 +79,54 @@
 <option value="pdf">PDF کتاب یا دستاویز</option>
 </select>
 </label>
-<label>عنوان<input id="entry-title"></label>
-<label class="wide">تفصیل<textarea id="entry-body"></textarea></label>
-<label>تاریخ<input id="entry-date"></label>
-<label>مقام<input id="entry-place"></label>
-<label class="wide">حوالہ<input id="entry-source"></label>
-<label class="wide">فائل منتخب کریں
+
+<label>عنوان (لازمی)
+<input id="entry-title" required>
+</label>
+
+<label class="wide">تفصیل (لازمی)
+<textarea id="entry-body" required></textarea>
+</label>
+
+<label>تاریخ (اختیاری)
+<input id="entry-date">
+</label>
+
+<label>مقام (اختیاری)
+<input id="entry-place">
+</label>
+
+<label class="wide">حوالہ (اختیاری)
+<input id="entry-source">
+</label>
+
+<label id="file-label" class="wide" hidden>
+فائل منتخب کریں (اختیاری)
 <input id="entry-file" type="file" accept="image/*,application/pdf">
 </label>
+
 </div>
-<button id="publish">محفوظ اور شائع کریں</button>
+
+<button id="publish" type="button">محفوظ اور شائع کریں</button>
 <p id="publish-message"></p>
+
 </div>
 </section>
+
+<section style="text-align:center;padding:25px;background:#f1f7ed">
+<img
+src="https://ywmwyoeqwsqvshbeqbvl.supabase.co/storage/v1/object/public/website-images/file_00000000c46c92088bba9c6a15e9ea43.png"
+alt="سید سلطان اکبر شاہ کاظمی"
+style="width:220px;max-width:90%;height:auto;border-radius:12px;">
+<h2>سید سلطان اکبر شاہ کاظمی</h2>
+</section>
+
 </main>
 
 <footer>© <span id="year"></span> AlkazmiMPS</footer>
+
 <script src="supabase-config.js"></script>
 <script src="app.js"></script>
+
 </body>
 </html>
-<section style="text-align:center;padding:25px;background:#f1f7ed">
-  <img src="https://ywmwyoeqwsqvshbeqbvl.supabase.co/storage/v1/object/public/website-images/file_00000000c46c92088bba9c6a15e9ea43.png"
-  alt="سید سلطان اکبر شاہ کاظمی"
-  style="width:220px;max-width:90%;height:auto;border-radius:12px;">
-  <h2>سید سلطان اکبر شاہ کاظمی</h2>
-</section>
