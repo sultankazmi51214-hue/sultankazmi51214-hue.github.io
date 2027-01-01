@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AlKazmiMPS | کاظمی معشوق اللہ پوترا سادات</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
@@ -33,6 +33,7 @@
 
 <section id="history">
 <h2>تاریخی مضامین</h2>
+<input id="search" type="search" placeholder="مضامین اور اندراجات میں تلاش کریں…" aria-label="تلاش">
 <div id="articles" class="cards"></div>
 </section>
 
@@ -108,6 +109,7 @@
 </div>
 
 <button id="publish" type="button">محفوظ اور شائع کریں</button>
+<button id="cancel-edit" type="button" class="secondary" hidden>ترمیم منسوخ کریں</button>
 <p id="publish-message"></p>
 
 </div>
@@ -126,7 +128,7 @@ style="width:220px;max-width:90%;height:auto;border-radius:12px;">
 <footer>© <span id="year"></span> AlkazmiMPS</footer>
 
 <script src="supabase-config.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 
 </body>
 </html>
