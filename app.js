@@ -220,4 +220,6 @@
 
  checkSession().then(load);
 
-})();
+console.log("AlKazmiMPS App Loaded");
+console.log("Publish Button:", document.getElementById("publish"));
+console.log("Supabase:", window.SUPABASE_URL);})();
